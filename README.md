@@ -1,5 +1,9 @@
 # statusChecker
 
+Built as a lightweight monitoring service to learn Python,
+FastAPI, type hints, testing, and API design while solving
+a real operational problem.
+
 A simple, lightweight website status and response-time monitoring tool built with Python, FastAPI, and requests. It allows you to define a list of target websites in a JSON configuration, check their status via a CLI tool, or expose the checks over a lightweight web API.
 
 ## Features
