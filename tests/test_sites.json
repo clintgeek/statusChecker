@@ -1,0 +1,20 @@
+{
+    "domains": [
+        {
+            "name": "FussyMonkeyDev",
+            "url": "https://fussymonkey.dev"
+        },
+        {
+            "name": "FitnessGeek",
+            "url": "https://fitnessgeek.clintgeek.com"
+        },
+        {
+            "name": "BadSite",
+            "url": "https://whatever"
+        },
+        {
+            "name": "BookGeek",
+            "url": "https://bookgeek.clintgeek.com"
+        }
+    ]
+}
